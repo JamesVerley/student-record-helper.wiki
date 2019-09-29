@@ -1,0 +1,1 @@
+Reference Note for the usage of SQLite in this project.
